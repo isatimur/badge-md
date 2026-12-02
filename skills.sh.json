@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Badge",
+      "description": "Turn your attendee list into name badges people can read across the room.",
+      "skills": ["badge-md"]
+    }
+  ]
+}

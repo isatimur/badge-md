@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "badge-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn your attendee list into name badges people can read across the room. Install via /plugin marketplace add isatimur/badge-md or npx skills add isatimur/badge-md.",
+  "plugins": [
+    {
+      "name": "badge-md",
+      "source": "./",
+      "description": "badge-md skill: attendee CSV → event JSON → validate → theme previews → print-ready badge sheets with crop marks.",
+      "homepage": "https://isatimur.github.io/badge-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

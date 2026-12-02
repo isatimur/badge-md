@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/badge-md/main/schema/badge-md.schema.json",
+  "event": "Kerning Days",
+  "subtitle": "Basel · 3–5 June 2027",
+  "theme": "swiss",
+  "size": "a6",
+  "sheet": "a4",
+  "sides": "single",
+  "fields": ["workshop"],
+  "lang": "en"
+}

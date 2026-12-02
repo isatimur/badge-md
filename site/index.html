@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Badge · Turn your attendee list into name badges people can read across the room.</title>
+<meta name="description" content="Turn your attendee list into name badges people can read across the room. An open-source agent skill and zero-dependency Node CLI: CSV in, print-ready badge sheets out.">
+<link rel="canonical" href="https://isatimur.github.io/badge-md/">
+<meta name="theme-color" content="#121211">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Badge">
+<meta property="og:description" content="Turn your attendee list into name badges people can read across the room.">
+<meta property="og:url" content="https://isatimur.github.io/badge-md/">
+<meta property="og:image" content="https://isatimur.github.io/badge-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Badge: three printed name badges on lanyards, in the bold, neon and symposium themes.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&amp;family=Public+Sans:wght@400;600;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="badge-md home"><span class="mark" aria-hidden="true"></span>badge-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/badge-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Badge · an open-source agent skill</p>
+        <h1>Turn your attendee list into name badges people can read across the room.</h1>
+        <p class="lede">Give your coding agent a CSV of names. It checks the list, shows you three themes, and prints sheets of badges with crop marks, ready to cut.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-line" href="examples/northlight-summit.html">Open a real sheet</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Three badges made by badge-md">
+        <figure class="hang hang-1">
+          <span class="strap" aria-hidden="true"></span>
+          <img src="shots/badge-neon.jpg" width="768" height="576" alt="A badge in the neon theme: Priya Raghunathan in white on a dark grid, a QR code, and a cyan attendee band">
+        </figure>
+        <figure class="hang hang-2">
+          <span class="strap" aria-hidden="true"></span>
+          <img src="shots/badge-bold.jpg" width="768" height="576" alt="A badge in the bold theme: Ines Albuquerque in heavy black type over a red speaker band">
+        </figure>
+        <figure class="hang hang-3">
+          <span class="strap" aria-hidden="true"></span>
+          <img src="shots/badge-symposium.jpg" width="768" height="576" alt="A badge in the symposium theme: Hannah Ødegaard in a navy serif over a dark red speaker band">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="tag">How it works</p>
+      <h2 id="how-title">Three steps from a spreadsheet to the lanyard.</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-no" aria-hidden="true">01</span>
+          <h3>Bring the list</h3>
+          <p>Export a CSV with a <code>name</code> column. Add pronouns, role, company and any column you like, such as track or table.</p>
+        </li>
+        <li>
+          <span class="step-no" aria-hidden="true">02</span>
+          <h3>Pick a look</h3>
+          <p>The agent shows your own names in three themes side by side. It warns you about names too long to read, before you print.</p>
+        </li>
+        <li>
+          <span class="step-no" aria-hidden="true">03</span>
+          <h3>Print and cut</h3>
+          <p>One HTML file: sheets with crop marks, double-sided backs for flip on long edge, or fold-over badges. Save it as PDF or print it.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="hall" aria-labelledby="hall-title">
+    <div class="wrap">
+      <h2 id="hall-title">Made for the far side of the hall.</h2>
+      <ul class="facts">
+        <li><b>Names never shrink past 24 pt.</b> Each name takes the largest size that fits on one or two lines. A long name goes to more lines with open spacing, never smaller.</li>
+        <li><b>Role bands you can read.</b> Speaker, staff, sponsor, press, or your own. The band label meets WCAG AA contrast, or validation tells you which colour to use.</li>
+        <li><b>Backs that line up.</b> Double-sided sheets mirror each back behind its front. A turned badge reads upright on the lanyard.</li>
+        <li><b>Every script.</b> Arabic and Hebrew run right to left. Greek, Cyrillic, Chinese, Vietnamese and accented names get matching fonts.</li>
+        <li><b>Pronouns only when given.</b> An empty cell prints nothing: no blank pill, no gap.</li>
+        <li><b>Optional contact QR.</b> A vCard per person, made by a small encoder that a separate decoder checks in the tests.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="themes" class="themes-sec" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="tag">Themes</p>
+      <h2 id="themes-title">Five themes, each with its own type.</h2>
+      <p class="section-lede">Every image on this page is real output from the engine, with fictional people.</p>
+      <div class="themes">
+        <figure>
+          <img src="shots/bold.jpg" width="1572" height="576" loading="lazy" alt="Bold conference theme: two badges with a black masthead, heavy grotesk names and deep red and blue role bands">
+          <figcaption><b>bold</b> Black masthead, heavy grotesk, a deep role band. Loud and clear.</figcaption>
+        </figure>
+        <figure>
+          <img src="shots/swiss.jpg" width="1572" height="576" loading="lazy" alt="Swiss minimal theme: two badges with a thin red or yellow role bar on top, a hairline rule and large neutral sans names">
+          <figcaption><b>swiss</b> Hairline rules, a strict grid, one bar of colour.</figcaption>
+        </figure>
+        <figure>
+          <img src="shots/neon.jpg" width="1572" height="576" loading="lazy" alt="Hackathon neon theme: two dark badges on a dot grid with white names, monospace details, QR codes and a cyan band">
+          <figcaption><b>neon</b> Dark dot grid, monospace details, electric bands.</figcaption>
+        </figure>
+        <figure>
+          <img src="shots/symposium.jpg" width="1572" height="576" loading="lazy" alt="Academic symposium theme: two centred badges with a spaced small-caps event line, navy serif names and slim role bands">
+          <figcaption><b>symposium</b> Centred serif, small capitals, quiet bands.</figcaption>
+        </figure>
+        <figure>
+          <img src="shots/meetup.jpg" width="1572" height="576" loading="lazy" alt="Friendly meetup theme: two coloured badges that say Hi, I'm above a white name card, with a rounded role pill">
+          <figcaption><b>meetup</b> “Hi, I’m” on a coloured badge, the name on a white card.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="examples-sec" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="tag">Examples</p>
+      <h2 id="examples-title">Six invented events, printed.</h2>
+      <p class="section-lede">Each sheet is the first printed page of an example in the repository. Open one to see every page.</p>
+      <ul class="sheets">
+        <li><a href="examples/northlight-summit.html"><img src="shots/sheet-northlight-summit.jpg" width="1632" height="2114" loading="lazy" alt="A US Letter sheet of six bold badges for Northlight Summit, with crop marks"><span><b>Northlight Summit</b> bold · 4 × 3 in · double-sided on US Letter</span></a></li>
+        <li><a href="examples/lantern-hack.html"><img src="shots/sheet-lantern-hack.jpg" width="2112" height="1634" loading="lazy" alt="A landscape sheet of six dark neon badges for Lantern Hack with QR codes, including Cyrillic, Chinese and Arabic names"><span><b>Lantern Hack</b> neon · 3 × 4 in · info back with Wi-Fi and a QR</span></a></li>
+        <li><a href="examples/lantern-hack.html"><img src="shots/back-lantern-hack.jpg" width="2112" height="1634" loading="lazy" alt="The back page of the Lantern Hack sheet: each badge back turned and mirrored so it prints behind its front"><span><b>The back of that sheet</b> mirrored for flip on long edge</span></a></li>
+        <li><a href="examples/tidewater-symposium.html"><img src="shots/sheet-tidewater-symposium.jpg" width="1632" height="2114" loading="lazy" alt="A fold-over sheet for the Tidewater Symposium: the programme printed upside down above each badge, with a dashed fold mark"><span><b>Tidewater Symposium</b> symposium · fold-over with the programme</span></a></li>
+        <li><a href="examples/kerning-days.html"><img src="shots/sheet-kerning-days.jpg" width="2248" height="1590" loading="lazy" alt="A landscape A4 sheet of two Swiss A6 badges for Kerning Days"><span><b>Kerning Days</b> swiss · A6 on A4</span></a></li>
+        <li><a href="examples/riverside-repair-cafe.html"><img src="shots/sheet-riverside-repair-cafe.jpg" width="2248" height="1590" loading="lazy" alt="An A4 sheet of nine card-size meetup badges for Riverside Repair Café in green, blue and red, with a Persian name"><span><b>Riverside Repair Café</b> meetup · card size · custom roles</span></a></li>
+        <li><a href="examples/qamar-data-forum.html"><img src="shots/sheet-qamar-data-forum.jpg" width="796" height="1122" loading="lazy" alt="An A6 badge in Arabic for Qamar Data Forum, set right to left, with a red speaker band"><span><b>ملتقى قمر للبيانات</b> bold · A6 · right to left</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="install-sec" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="tag">Install</p>
+      <h2 id="install-title">Add it to your agent.</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/badge-md
+/plugin install badge-md@badge-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, with skills.sh</h3>
+          <pre><code>npx skills add isatimur/badge-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx badge-md render event.json --csv people.csv</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. No dependencies. Playwright is optional, for PDF export.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark"><span class="mark" aria-hidden="true"></span>badge-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/badge-md">Source on GitHub</a>. The QR encoder comes from <a href="https://github.com/isatimur/menu-md">menu-md</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

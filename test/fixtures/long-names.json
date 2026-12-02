@@ -1,0 +1,13 @@
+{
+  "event": "Long Names Test Conference of the Assembled Societies",
+  "subtitle": "A fixture for the print check · not an event",
+  "theme": "bold",
+  "size": "cr80",
+  "sheet": "none",
+  "sides": "duplex",
+  "back": "info",
+  "info": "Wi-Fi: long-names-guest\nPassword: a-fairly-long-password-2027\n\n- Every name here is fictional\n- The check renders each theme at each size",
+  "qr": true,
+  "fields": ["track", "table"],
+  "lang": "en"
+}

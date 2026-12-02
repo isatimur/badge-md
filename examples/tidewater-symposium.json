@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/badge-md/main/schema/badge-md.schema.json",
+  "event": "Tidewater Symposium on Coastal Ecology",
+  "subtitle": "Third meeting · 22–24 September 2027",
+  "theme": "symposium",
+  "size": "4x3",
+  "sheet": "letter",
+  "sides": "fold",
+  "back": "info",
+  "info": "Programme\n\n- Wednesday: keynote, 09:30, Lecture Hall A\n- Thursday: field visit to the salt marsh\n- Friday: posters and closing panel\n\nThe library and the reading room stay open until 20:00.",
+  "fields": [{ "key": "session", "label": "Session" }],
+  "lang": "en"
+}

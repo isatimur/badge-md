@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/badge-md/main/schema/badge-md.schema.json",
+  "title": "badge-md event",
+  "description": "One event's name badges. People come from a CSV next to this file, from --csv, or from the people list.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["event"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "event": { "type": "string", "minLength": 1, "maxLength": 60, "description": "The event name, printed at the top of every badge." },
+    "subtitle": { "type": "string", "maxLength": 80, "description": "A short line next to the event name, such as the city and dates." },
+    "theme": { "enum": ["bold", "swiss", "neon", "symposium", "meetup"], "default": "bold" },
+    "size": { "enum": ["4x3", "a6", "3x4", "cr80"], "default": "4x3", "description": "4x3: 4 x 3 in landscape. a6: 105 x 148 mm. 3x4: 3 x 4 in portrait. cr80: ID card." },
+    "sheet": { "enum": ["none", "a4", "letter"], "default": "a4", "description": "Print several badges on a sheet with crop marks, or one per page (none)." },
+    "sides": { "enum": ["single", "duplex", "fold"], "default": "single", "description": "duplex prints a back page after each front, for flip on long edge. fold prints front and back on one piece to fold in half." },
+    "back": { "enum": ["same", "info"], "default": "same", "description": "What the back shows: the same as the front, or the info text." },
+    "info": { "type": "string", "maxLength": 500, "description": "Text for the info back: Wi-Fi, schedule. A blank line starts a paragraph; lines that start with - make a list." },
+    "greeting": { "type": "string", "maxLength": 40, "description": "A line above the name, such as \"Hi, I'm\"." },
+    "qr": { "type": "boolean", "default": false, "description": "Print a QR code with the person's contact card (vCard)." },
+    "fields": {
+      "type": "array",
+      "maxItems": 3,
+      "description": "Extra CSV columns to print, such as track or table.",
+      "items": {
+        "oneOf": [
+          { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$" },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["key"],
+            "properties": {
+              "key": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_-]*$" },
+              "label": { "type": "string", "maxLength": 24 }
+            }
+          }
+        ]
+      }
+    },
+    "roles": {
+      "type": "object",
+      "description": "Role bands. Built in: attendee, speaker, staff, sponsor, press. A new role needs a color.",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "label": { "type": "string", "minLength": 1, "maxLength": 24 },
+          "color": { "type": "string", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$" },
+          "text": { "type": "string", "pattern": "^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$", "description": "The band label colour. It must reach 4.5:1 contrast on the band." }
+        }
+      }
+    },
+    "default_role": { "type": "string", "default": "attendee" },
+    "lang": { "type": "string", "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$", "default": "en" },
+    "people": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "badge_name": { "type": "string", "maxLength": 40, "description": "A shorter name to print instead of the full name." },
+          "pronouns": { "type": "string", "maxLength": 24 },
+          "role": { "type": "string", "maxLength": 30 },
+          "company": { "type": "string", "maxLength": 60 },
+          "title": { "type": "string", "maxLength": 60 },
+          "email": { "type": "string", "maxLength": 100 },
+          "phone": { "type": "string", "maxLength": 40 },
+          "url": { "type": "string", "maxLength": 100 }
+        },
+        "additionalProperties": { "type": "string", "maxLength": 40 }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/badge-md/main/schema/badge-md.schema.json",
+  "event": "ملتقى قمر للبيانات",
+  "subtitle": "عمّان، ٣–٤ آذار ٢٠٢٧",
+  "theme": "bold",
+  "size": "a6",
+  "sheet": "none",
+  "sides": "single",
+  "roles": {
+    "attendee": { "label": "مشارك" },
+    "speaker": { "label": "متحدث" },
+    "staff": { "label": "فريق التنظيم" },
+    "sponsor": { "label": "راعٍ" },
+    "press": { "label": "صحافة" }
+  },
+  "lang": "ar"
+}

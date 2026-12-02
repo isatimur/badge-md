@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/badge-md/main/schema/badge-md.schema.json",
+  "event": "Lantern Hack",
+  "subtitle": "48 hours · 9–11 April 2027",
+  "theme": "neon",
+  "size": "3x4",
+  "sheet": "letter",
+  "sides": "duplex",
+  "back": "info",
+  "info": "Wi-Fi: lantern-guest\nPassword: build-something-kind\n\n- Demos start Sunday 14:00\n- Food in the atrium every 4 hours\n- Stuck? Find anyone with a staff band\n\nScan the code to save my contact.",
+  "qr": true,
+  "fields": ["team"],
+  "lang": "en"
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "badge-md",
+  "displayName": "Badge",
+  "version": "0.1.0",
+  "description": "Turn your attendee list into name badges people can read across the room. Sheets with crop marks, double-sided or fold-over, five themes. Install: /plugin marketplace add isatimur/badge-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/badge-md/",
+  "repository": "https://github.com/isatimur/badge-md",
+  "license": "MIT",
+  "keywords": ["name-badges", "events", "print", "html", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

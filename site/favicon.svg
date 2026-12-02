@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>badge-md</title>
+  <path d="M22 0h20v14H22z" fill="#ffd60a"/>
+  <rect x="25" y="10" width="14" height="9" rx="2" fill="#8b8e88"/>
+  <rect x="8" y="16" width="48" height="46" rx="5" fill="#121211"/>
+  <rect x="13" y="21" width="38" height="25" rx="2" fill="#ffffff"/>
+  <path d="M18 30h24M18 37h16" stroke="#121211" stroke-width="5" stroke-linecap="round"/>
+  <rect x="8" y="49" width="48" height="13" rx="0" fill="#e4002b"/>
+  <rect x="8" y="57" width="48" height="5" rx="2" fill="#e4002b"/>
+</svg>

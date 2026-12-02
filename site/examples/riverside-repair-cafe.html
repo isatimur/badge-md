@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riverside Repair Café · badges</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&amp;family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&amp;family=Noto+Sans+Arabic:wght@400;600;800&amp;display=swap">
+<style>
+@page{size:297mm 210mm;margin:0}
+:root{--page-w:297mm;--page-h:210mm;--fallback:"Noto Sans","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans JP","Noto Sans SC","Noto Sans KR","Noto Sans Devanagari","Noto Sans Thai"}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9dad6;padding:36px 16px 56px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.pages{display:flex;flex-direction:column;align-items:center;gap:14px}
+.page-label{font:500 13px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#33363b;margin-top:18px}
+.page-label:first-child{margin-top:0}
+.page{position:relative;flex:none;background:#fff;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.08),0 12px 32px rgba(0,0,0,.16)}
+.slot{position:absolute}
+.slot.turn{transform:rotate(180deg)}
+.marks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.piece{position:relative;width:100%;height:100%}
+.piece.fold .panel{position:absolute;left:0;width:100%;height:50%}
+.piece.fold .panel-back{top:0;transform:rotate(180deg)}
+.piece.fold .panel-front{bottom:0}
+.badge{position:relative;width:var(--bw);height:var(--bh);overflow:hidden;display:flex;flex-direction:column;font-size:var(--base);line-height:1.2;overflow-wrap:anywhere}
+.badge bdi.rtl,[dir=rtl] .badge *{letter-spacing:0!important}
+.b-event,.b-role{flex:none}
+.b-main{flex:1 1 auto;min-height:0;min-width:0;display:flex;flex-direction:column;overflow:hidden;font-size:calc(var(--meta,1) * 1em)}
+.b-namebox{flex:1 1 0;min-height:0;display:flex;flex-direction:column;justify-content:center}
+.b-name{font-size:var(--name-pt,24pt);line-height:1;white-space:nowrap;overflow-wrap:normal}
+.b-name.wrap{white-space:normal;text-wrap:balance;word-break:keep-all}
+.badge .b-name[data-dir=rtl]{line-height:1.22;padding-bottom:.2em}
+.b-name.tight{white-space:normal;overflow-wrap:anywhere;hyphens:auto}
+.badge .b-name.many{line-height:1.08}
+.badge.lean-1 .b-fields,.badge.lean-2 .b-fields,.badge.lean-2 .b-org{display:none}
+.badge .b-name.many[data-dir=rtl]{line-height:1.3}
+.b-foot{flex:none;display:flex;align-items:flex-end;gap:.9em}
+.b-meta{flex:1 1 auto;min-width:0}
+.b-qr{flex:none;width:var(--qr);height:var(--qr);background:#fff}
+.b-qr svg{display:block;width:100%;height:100%}
+.b-fields{display:flex;flex-wrap:wrap;gap:.25em .9em}
+.b-fields div{display:flex;gap:.35em;align-items:baseline}
+.b-info p+p,.b-info p+ul,.b-info ul+p,.b-info ul+ul{margin-top:.5em}
+.b-info ul{list-style:none}
+.b-info li{position:relative;padding-inline-start:1em}
+.b-info li::before{content:"\2013";position:absolute;inset-inline-start:0}
+.preview-row{display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start;margin-bottom:36px}
+.preview{display:flex;flex-direction:column;align-items:center;gap:10px}
+.preview .pair{display:flex;gap:18px;flex-wrap:wrap;justify-content:center;align-items:flex-start}
+.preview .badge{box-shadow:0 1px 2px rgba(0,0,0,.08),0 12px 32px rgba(0,0,0,.16)}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:var(--page-w);background:none}
+  body{padding:0}
+  .pages{display:block}
+  .page-label{display:none}
+  .page{box-shadow:none;break-after:page;page-break-after:always}
+  .page:last-child{break-after:auto;page-break-after:auto}
+}
+
+.theme-meetup{background:var(--role);color:var(--role-ink);font-family:"Atkinson Hyperlegible",var(--fallback),"Helvetica Neue",Arial,sans-serif}
+.theme-meetup .b-event{display:flex;justify-content:space-between;align-items:baseline;gap:1em;padding:.95em 1.2em 0;font-size:.82em;font-weight:700;line-height:1.15}
+.theme-meetup .b-sub{font-weight:400;text-align:end}
+.theme-meetup .b-main{padding:.35em .9em .75em}
+.theme-meetup .b-greet{font-family:"Bricolage Grotesque",var(--fallback),sans-serif;font-weight:800;font-size:1.75em;letter-spacing:-.02em;line-height:1;padding:0 .2em .3em}
+.theme-meetup .b-namebox{background:#fff;color:#1d1a2b;border-radius:.9em;padding:.4em .8em;box-shadow:inset 0 -.25em 0 rgba(0,0,0,.06)}
+.theme-meetup .b-name{font-family:"Bricolage Grotesque",var(--fallback),sans-serif;font-weight:800;letter-spacing:-.025em;line-height:.95;font-variation-settings:"opsz" 96}
+.theme-meetup .b-pron{align-self:flex-start;margin:.5em .2em 0;border:.14em solid currentColor;border-radius:99em;padding:.08em .65em .12em;font-weight:700;font-size:1.02em;line-height:1.15}
+.theme-meetup .b-foot{margin-top:.5em;padding:0 .2em}
+.theme-meetup .b-org{font-size:1.08em;font-weight:700;line-height:1.25}
+.theme-meetup .b-org .b-title{font-weight:400}
+.theme-meetup .b-fields{margin-top:.25em;font-size:.95em}
+.theme-meetup .b-fields dt{font-weight:400}
+.theme-meetup .b-fields dt::after{content:":"}
+.theme-meetup .b-fields dd{font-weight:700}
+.theme-meetup .b-qr{border-radius:.3em;overflow:hidden}
+.theme-meetup .b-back{gap:0}
+.theme-meetup .b-owner{font-family:"Bricolage Grotesque",var(--fallback),sans-serif;font-weight:800;font-size:1.6em;letter-spacing:-.02em;line-height:1;padding:0 .15em .4em}
+.theme-meetup .b-info{flex:1 1 auto;min-height:0;background:#fff;color:#1d1a2b;border-radius:.9em;padding:.7em .9em;font-size:1em;line-height:1.38}
+.theme-meetup .b-role{display:flex;justify-content:center;padding:0 1em .9em;font-family:"Bricolage Grotesque",var(--fallback),sans-serif;font-size:1.05em;font-weight:800;letter-spacing:.1em;text-transform:uppercase;line-height:1}
+.theme-meetup .b-role-label{border:.13em solid currentColor;border-radius:99em;padding:.35em 1em .3em}
+
+</style>
+</head>
+<body>
+<main class="pages">
+<p class="page-label">Sheet 1 · page 1 of 1</p>
+<div class="page page-front" data-sheet="0" style="width:297mm;height:210mm"><svg class="marks" viewBox="0 0 297 210" preserveAspectRatio="none" aria-hidden="true"><g stroke="#000" stroke-width="0.2" fill="none"><line x1="13.55" y1="18.4" x2="13.55" y2="14.899999999999999" /><line x1="13.55" y1="191.6" x2="13.55" y2="195.1" /><line x1="67.53" y1="18.4" x2="67.53" y2="14.899999999999999" /><line x1="67.53" y1="191.6" x2="67.53" y2="195.1" /><line x1="121.51" y1="18.4" x2="121.51" y2="14.899999999999999" /><line x1="121.51" y1="191.6" x2="121.51" y2="195.1" /><line x1="175.49" y1="18.4" x2="175.49" y2="14.899999999999999" /><line x1="175.49" y1="191.6" x2="175.49" y2="195.1" /><line x1="229.47" y1="18.4" x2="229.47" y2="14.899999999999999" /><line x1="229.47" y1="191.6" x2="229.47" y2="195.1" /><line x1="283.45" y1="18.4" x2="283.45" y2="14.899999999999999" /><line x1="283.45" y1="191.6" x2="283.45" y2="195.1" /><line x1="12.55" y1="19.4" x2="9.05" y2="19.4" /><line x1="284.45" y1="19.4" x2="287.95" y2="19.4" /><line x1="12.55" y1="105" x2="9.05" y2="105" /><line x1="284.45" y1="105" x2="287.95" y2="105" /><line x1="12.55" y1="190.6" x2="9.05" y2="190.6" /><line x1="284.45" y1="190.6" x2="287.95" y2="190.6" /></g><style>.fold{stroke-dasharray:0.8 0.6}</style></svg>
+<div class="slot" style="left:13.55mm;top:19.4mm;width:53.98mm;height:85.6mm" data-i="0"><section class="badge theme-meetup size-cr80 side-front" data-role="fixer" data-nmax="32" data-nmin="24" style="--bw:53.98mm;--bh:85.6mm;--base:7pt;--qr:17mm;--role:#127a5a;--role-ink:#ffffff">
+<div class="b-event"><span class="b-event-name"><bdi>Riverside Repair Café</bdi></span><span class="b-sub"><bdi>First Saturday</bdi></span></div>
+<div class="b-main"><p class="b-greet"><bdi>Hi, I&#39;m</bdi></p><div class="b-namebox"><h2 class="b-name"><bdi>Olena Kovalenko</bdi></h2></div><p class="b-pron"><bdi>she/her</bdi></p><div class="b-foot"><div class="b-meta"><dl class="b-fields"><div><dt><bdi>Fixes</bdi></dt><dd><bdi>Bikes</bdi></dd></div></dl></div></div></div>
+<div class="b-role"><span class="b-role-label"><bdi>Fixer</bdi></span></div>
+</section></div>
+<div class="slot" style="left:67.53mm;top:19.4mm;width:53.98mm;height:85.6mm" data-i="1"><section class="badge theme-meetup size-cr80 side-front" data-role="fixer" data-nmax="32" data-nmin="24" style="--bw:53.98mm;--bh:85.6mm;--base:7pt;--qr:17mm;--role:#127a5a;--role-ink:#ffffff">
+<div class="b-event"><span class="b-event-name"><bdi>Riverside Repair Café</bdi></span><span class="b-sub"><bdi>First Saturday</bdi></span></div>
+<div class="b-main"><p class="b-greet"><bdi>Hi, I&#39;m</bdi></p><div class="b-namebox"><h2 class="b-name"><bdi>Abdi Warsame</bdi></h2></div><p class="b-pron"><bdi>he/him</bdi></p><div class="b-foot"><div class="b-meta"><dl class="b-fields"><div><dt><bdi>Fixes</bdi></dt><dd><bdi>Electronics</bdi></dd></div></dl></div></div></div>
+<div class="b-role"><span class="b-role-label"><bdi>Fixer</bdi></span></div>
+</section></div>
+<div class="slot" style="left:121.51mm;top:19.4mm;width:53.98mm;height:85.6mm" data-i="2"><section class="badge theme-meetup size-cr80 side-front" data-role="host" data-nmax="32" data-nmin="24" style="--bw:53.98mm;--bh:85.6mm;--base:7pt;--qr:17mm;--role:#2546c8;--role-ink:#ffffff">
+<div class="b-event"><span class="b-event-name"><bdi>Riverside Repair Café</bdi></span><span class="b-sub"><bdi>First Saturday</bdi></span></div>
+<div class="b-main"><p class="b-greet"><bdi>Hi, I&#39;m</bdi></p><div class="b-namebox"><h2 class="b-name"><bdi>Thảo Nguyễn</bdi></h2></div><p class="b-pron"><bdi>she/her</bdi></p></div>
+<div class="b-role"><span class="b-role-label"><bdi>Host</bdi></span></div>
+</section></div>
+<div class="slot" style="left:175.49mm;top:19.4mm;width:53.98mm;height:85.6mm" data-i="3"><section class="badge theme-meetup size-cr80 side-front" data-role="fixer" data-nmax="32" data-nmin="24" style="--bw:53.98mm;--bh:85.6mm;--base:7pt;--qr:17mm;--role:#127a5a;--role-ink:#ffffff">
+<div class="b-event"><span class="b-event-name"><bdi>Riverside Repair Café</bdi></span><span class="b-sub"><bdi>First Saturday</bdi></span></div>
+<div class="b-main"><p class="b-greet"><bdi>Hi, I&#39;m</bdi></p><div class="b-namebox"><h2 class="b-name" data-dir="rtl"><bdi class="rtl">شیرین رضایی</bdi></h2></div><p class="b-pron"><bdi>she/her</bdi></p><div class="b-foot"><div class="b-meta"><dl class="b-fields"><div><dt><bdi>Fixes</bdi></dt><dd><bdi>Sewing</bdi></dd></div></dl></div></div></div>
+<div class="b-role"><span class="b-role-label"><bdi>Fixer</bdi></span></div>
+</section></div>
+<div class="slot" style="left:229.47mm;top:19.4mm;width:53.98mm;height:85.6mm" data-i="4"><section class="badge theme-meetup size-cr80 side-front" data-role="attendee" data-nmax="32" data-nmin="24" style="--bw:53.98mm;--bh:85.6mm;--base:7pt;--qr:17mm;--role:#d7263d;--role-ink:#ffffff">
+<div class="b-event"><span class="b-event-name"><bdi>Riverside Repair Café</bdi></span><span class="b-sub"><bdi>First Saturday</bdi></span></div>
+<div class="b-main"><p class="b-greet"><bdi>Hi, I&#39;m</bdi></p><div class="b-namebox"><h2 class="b-name"><bdi>Gus Hartley</bdi></h2></div><p class="b-pron"><bdi>he/him</bdi></p></div>
+<div class="b-role"><span class="b-role-label"><bdi>Neighbour</bdi></span></div>
+</section></div>
+<div class="slot" style="left:13.55mm;top:105mm;width:53.98mm;height:85.6mm" data-i="5"><section class="badge theme-meetup size-cr80 side-front" data-role="attendee" data-nmax="32" data-nmin="24" style="--bw:53.98mm;--bh:85.6mm;--base:7pt;--qr:17mm;--role:#d7263d;--role-ink:#ffffff">
+<div class="b-event"><span class="b-event-name"><bdi>Riverside Repair Café</bdi></span><span class="b-sub"><bdi>First Saturday</bdi></span></div>
+<div class="b-main"><p class="b-greet"><bdi>Hi, I&#39;m</bdi></p><div class="b-namebox"><h2 class="b-name"><bdi>Margarethe Vandersloot-Pemberton</bdi></h2></div><p class="b-pron"><bdi>she/her</bdi></p></div>
+<div class="b-role"><span class="b-role-label"><bdi>Neighbour</bdi></span></div>
+</section></div>
+<div class="slot" style="left:67.53mm;top:105mm;width:53.98mm;height:85.6mm" data-i="6"><section class="badge theme-meetup size-cr80 side-front" data-role="fixer" data-nmax="32" data-nmin="24" style="--bw:53.98mm;--bh:85.6mm;--base:7pt;--qr:17mm;--role:#127a5a;--role-ink:#ffffff">
+<div class="b-event"><span class="b-event-name"><bdi>Riverside Repair Café</bdi></span><span class="b-sub"><bdi>First Saturday</bdi></span></div>
+<div class="b-main"><p class="b-greet"><bdi>Hi, I&#39;m</bdi></p><div class="b-namebox"><h2 class="b-name"><bdi>Ravi Pillai</bdi></h2></div><div class="b-foot"><div class="b-meta"><dl class="b-fields"><div><dt><bdi>Fixes</bdi></dt><dd><bdi>Lamps, radios</bdi></dd></div></dl></div></div></div>
+<div class="b-role"><span class="b-role-label"><bdi>Fixer</bdi></span></div>
+</section></div>
+<div class="slot" style="left:121.51mm;top:105mm;width:53.98mm;height:85.6mm" data-i="7"><section class="badge theme-meetup size-cr80 side-front" data-role="host" data-nmax="32" data-nmin="24" style="--bw:53.98mm;--bh:85.6mm;--base:7pt;--qr:17mm;--role:#2546c8;--role-ink:#ffffff">
+<div class="b-event"><span class="b-event-name"><bdi>Riverside Repair Café</bdi></span><span class="b-sub"><bdi>First Saturday</bdi></span></div>
+<div class="b-main"><p class="b-greet"><bdi>Hi, I&#39;m</bdi></p><div class="b-namebox"><h2 class="b-name"><bdi>Ellie Brannigan</bdi></h2></div><p class="b-pron"><bdi>they/them</bdi></p></div>
+<div class="b-role"><span class="b-role-label"><bdi>Host</bdi></span></div>
+</section></div>
+<div class="slot" style="left:175.49mm;top:105mm;width:53.98mm;height:85.6mm" data-i="8"><section class="badge theme-meetup size-cr80 side-front" data-role="attendee" data-nmax="32" data-nmin="24" style="--bw:53.98mm;--bh:85.6mm;--base:7pt;--qr:17mm;--role:#d7263d;--role-ink:#ffffff">
+<div class="b-event"><span class="b-event-name"><bdi>Riverside Repair Café</bdi></span><span class="b-sub"><bdi>First Saturday</bdi></span></div>
+<div class="b-main"><p class="b-greet"><bdi>Hi, I&#39;m</bdi></p><div class="b-namebox"><h2 class="b-name"><bdi>Kofi Asante</bdi></h2></div></div>
+<div class="b-role"><span class="b-role-label"><bdi>Neighbour</bdi></span></div>
+</section></div>
+</div>
+</main>
+<script>(function(){
+function lines(el){var lh=parseFloat(getComputedStyle(el).lineHeight)||1;return Math.round(el.offsetHeight/lh);}
+function room(box){var cs=getComputedStyle(box);return box.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);}
+function nameFits(box,el){return el.scrollWidth<=el.clientWidth+0.5&&el.offsetHeight<=room(box)+0.5;}
+function fits(box,el,max){return nameFits(box,el)&&lines(el)<=max;}
+function best(b,box,el,mode,max,hi,lo){el.className='b-name'+(mode?' '+mode:'');for(var s=hi;s>=lo;s-=1){b.style.setProperty('--name-pt',s+'pt');if(fits(box,el,max))return s;}return 0;}
+function fitName(b){var box=b.querySelector('.b-namebox'),el=b.querySelector('.b-name');if(!box||!el)return;
+var hi=parseFloat(b.dataset.nmax),lo=parseFloat(b.dataset.nmin);
+var one=best(b,box,el,'',1,hi,lo);var two=best(b,box,el,'wrap',2,hi,lo);
+var mode='',s=one;if(two&&(!one||two>=one*1.18)){mode='wrap';s=two;}
+if(!s){s=lo;mode=best(b,box,el,'wrap many',99,lo,lo)?'wrap many':'tight many';}
+el.className='b-name'+(mode?' '+mode:'');b.style.setProperty('--name-pt',s+'pt');
+if(lines(el)<3)el.classList.remove('many');
+b.setAttribute('data-name-pt',String(s));b.setAttribute('data-name-lines',String(lines(el)));}
+function nameOver(b){var el=b.querySelector('.b-name'),box=b.querySelector('.b-namebox');return !!(el&&box&&!nameFits(box,el));}
+function over(b){var m=b.querySelector('.b-main');return b.scrollHeight>b.clientHeight+1||(m&&m.scrollHeight>m.clientHeight+1)||nameOver(b);}
+function fit(){var bad=0;document.querySelectorAll('.badge').forEach(function(b){var k=1;b.style.setProperty('--meta','1');b.classList.remove('lean-1','lean-2');b.removeAttribute('data-lean');fitName(b);
+while(over(b)&&k>0.76){k=Math.round((k-0.06)*100)/100;b.style.setProperty('--meta',String(k));fitName(b);}
+for(var l=1;l<=2&&over(b);l++){b.classList.add('lean-'+l);fitName(b);b.setAttribute('data-lean',String(l));}
+b.setAttribute('data-meta',String(k));var ok=!over(b);b.setAttribute('data-fit',ok?'ok':'overflow');if(!ok)bad++;});
+document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

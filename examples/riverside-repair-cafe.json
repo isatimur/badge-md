@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/badge-md/main/schema/badge-md.schema.json",
+  "event": "Riverside Repair Café",
+  "subtitle": "First Saturday",
+  "theme": "meetup",
+  "size": "cr80",
+  "sheet": "a4",
+  "sides": "single",
+  "greeting": "Hi, I'm",
+  "fields": [{ "key": "fixes", "label": "Fixes" }],
+  "roles": {
+    "fixer": { "label": "Fixer", "color": "#127a5a" },
+    "host": { "label": "Host", "color": "#2546c8" },
+    "attendee": { "label": "Neighbour" }
+  },
+  "lang": "en"
+}

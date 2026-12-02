@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/badge-md/main/schema/badge-md.schema.json",
+  "event": "Northlight Summit",
+  "subtitle": "Porto · 14–15 May 2027",
+  "theme": "bold",
+  "size": "4x3",
+  "sheet": "letter",
+  "sides": "duplex",
+  "back": "same",
+  "fields": ["track"],
+  "lang": "en"
+}
