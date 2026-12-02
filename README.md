@@ -41,7 +41,7 @@ npx skills add isatimur/badge-md
 Command line (Node 20 or newer):
 
 ```bash
-npx badge-md render event.json --csv people.csv --out badges.html
+npx github:isatimur/badge-md render event.json --csv people.csv --out badges.html
 ```
 
 ## Ask your agent
